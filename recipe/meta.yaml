@@ -3,7 +3,7 @@
 
 package:
   name: r-admm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b65d8250813dfdaacf4092eb5e9ed4f21b383ac2ba7c8b6a177e1fe92dc0cb33
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
